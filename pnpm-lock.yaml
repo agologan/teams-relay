@@ -176,14 +176,14 @@ importers:
         specifier: ^2.1.5
         version: 2.1.6(hono@4.13.16)
       '@microsoft/agents-activity':
-        specifier: ^1.9.1
-        version: 1.9.1
+        specifier: ^1.10.2
+        version: 1.10.2
       '@microsoft/agents-hosting':
-        specifier: ^1.9.1
-        version: 1.9.1
+        specifier: ^1.10.2
+        version: 1.10.2(@opentelemetry/api@1.10.0)
       '@microsoft/agents-hosting-extensions-msteams':
-        specifier: ^1.9.1
-        version: 1.9.1(debug@4.4.3)
+        specifier: ^1.10.2
+        version: 1.10.2(@opentelemetry/api@1.10.0)(debug@4.4.3)
       handlebars:
         specifier: ^4.7.10
         version: 4.7.10
@@ -205,7 +205,7 @@ importers:
         version: 1.0.0(ajv@8.20.0)
       node:
         specifier: runtime:^26.13.0
-        version: runtime:26.13.1
+        version: runtime:26.14.0
       oxfmt:
         specifier: ^0.67.0
         version: 0.67.0
@@ -318,12 +318,12 @@ packages:
     resolution: {integrity: sha512-9n2pWK61veAuN0V20t9lOuoV4CFMdyAZ1ygZzvBGk/pBBJRib/PjL9PLXa/aI2CcPpyHfqVsxxqLCYl6uZlfDw==}
     engines: {node: '>=22.0.0'}
 
-  '@azure/msal-common@16.13.0':
-    resolution: {integrity: sha512-rOAy0KUcyBbdwVJ+f3uPpthXatFLLZN+/KWAsTLzk1aB23Xl9DRmmXYwSvBFOZyXj4jUQQ5FKxxRkhAFW1fOow==}
+  '@azure/msal-common@16.14.3':
+    resolution: {integrity: sha512-tz3GvMrR9V/plb2lDdW8qaO8CPpfZevdExBKjltzzbAtyhK0eB2UIvji1aU+gkyHj3fxQ2ie+LNHyMXdmo8wOg==}
     engines: {node: '>=0.8.0'}
 
-  '@azure/msal-node@5.6.0':
-    resolution: {integrity: sha512-uFY9NxrWHw8PwZx7gAX6PDn+9vdfS05+levc/kwkx77IkjfaldnQbbcQzzDIZ5Hq5Zdr6/z92oAIoRWKp6MnOA==}
+  '@azure/msal-node@7.1.1':
+    resolution: {integrity: sha512-zHXTJB38XVrsNaXrPBCMqEUjeyQysFfgmKtUHRDsEKTRjNIPckJ/w6fE5wBXrmJXBim1D3C7O7LOag0msPTrgw==}
     engines: {node: '>=20'}
 
   '@babel/runtime@7.29.10':
@@ -492,21 +492,21 @@ packages:
     peerDependencies:
       hono: ^4 || ^5.0.0-0
 
-  '@microsoft/agents-activity@1.9.1':
-    resolution: {integrity: sha512-uYp/nDqhhVNk9P19hdMz8WS9art0Qd8M+O1bWt/oISt7C+WEzUqh9HNXJBOrkG7JiwaRlu7CP48nFrFp/1hGsQ==}
-    engines: {node: '>=20.0.0'}
+  '@microsoft/agents-activity@1.10.2':
+    resolution: {integrity: sha512-a1I5W0Voa5uqK06WU4tjBwdwElqhMDTnA8UFsz8CbQARHr8Ix7pWq09rjdTADkMuuek7qrma5l6LqALdn/E0jg==}
+    engines: {node: '>=22.0.0'}
 
-  '@microsoft/agents-hosting-extensions-msteams@1.9.1':
-    resolution: {integrity: sha512-Cl34IIXLrUwM0HWtLbF8VuYSvEnSxZJ/+SE0VAelY+w6iEN+AmL1vRnDUg0/LNnqHxAk7c7eLe1FvR2+Uq0ggQ==}
-    engines: {node: '>=20.0.0'}
+  '@microsoft/agents-hosting-extensions-msteams@1.10.2':
+    resolution: {integrity: sha512-UBzO8qvX24enSokw2yJx0wbW516boabgLL0pfnq3aZWQip2a1nLJCtFY39MOFWSFugDwcXWsh2Fyo79latyShw==}
+    engines: {node: '>=22.12.0'}
 
-  '@microsoft/agents-hosting@1.9.1':
-    resolution: {integrity: sha512-sebwK3m9dznt7yEGafljjevJyPaWZxN0cpgcb/947/2Qa/Aai41xbmvatWWAxSHXZ9kuoRH/3ZZcstZsjwoJ1A==}
-    engines: {node: '>=20.0.0'}
+  '@microsoft/agents-hosting@1.10.2':
+    resolution: {integrity: sha512-l8ZNDQTGrSwNaXwivRwE5hOxhYkB7U+mIi3HlnSsVpUEGAZoNp+RMgXP71J4C9RRNp2qGXo6ySukoKNFN5VGhQ==}
+    engines: {node: '>=22.0.0'}
 
-  '@microsoft/agents-telemetry@1.9.1':
-    resolution: {integrity: sha512-SnD+yZUViynkuu01zbhelGWWeODg+AHmCjGflcaa29MRMLZFjZRE1eSAi1hSpV6tcHrqf+GZkK1IgFlIqTppxA==}
-    engines: {node: '>=20.0.0'}
+  '@microsoft/agents-telemetry@1.10.2':
+    resolution: {integrity: sha512-dhxe7hbQU2hwXPTCj235v1OtWNP4V9T+Eph7PtMWg8QQJOFRB1RRQ8o9s5XFkXXm5JbWcxQuWk1iGfs65D02nQ==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
       '@opentelemetry/api': '1'
       '@opentelemetry/api-logs': '>=0.214.0 <1'
@@ -534,21 +534,25 @@ packages:
       stream-browserify:
         optional: true
 
-  '@microsoft/teams.api@2.0.14':
-    resolution: {integrity: sha512-mEHBgs7yklydQWTlfGFok5i7np2WxOKS3j6aMgRH0HVfiLqenPjGm0NAWKR/Hg29n9ODtGZZeuIXNCwIYQ8syA==}
-    engines: {node: '>=20'}
+  '@microsoft/teams.api@2.1.0':
+    resolution: {integrity: sha512-tS7NRqxpyzrgCwHCZh4xUys1Waon/cEtVb801Yx6DekOIOZaOgHA4KFuspM6FvlErzTt5tm6GGlXDstm4dkHbw==}
+    engines: {node: '>=22.12.0'}
 
-  '@microsoft/teams.cards@2.0.14':
-    resolution: {integrity: sha512-qrWnjJVgMPO8vvbLEiTeBLrrRLsr4rletQnuP9fPMXTTcrNx+Dh0gYWtQAOBvpoAuFo5tTXR/waNFNUm8IZtBw==}
-    engines: {node: '>=20'}
+  '@microsoft/teams.cards@2.1.0':
+    resolution: {integrity: sha512-Ok6WRhcfflCZmPqP5g3DtG5/MKPyXamll8gyuxGtNBhZLfitQtr0TAdcvXN8I4B6c7hoqSBDthvQ0aDReWTzXA==}
+    engines: {node: '>=22.12.0'}
 
-  '@microsoft/teams.common@2.0.14':
-    resolution: {integrity: sha512-cjf3b/2sr5RqqiOaDuogJQ9fUNRZjDSh9eBEAv6NqkigNNLLjDgEgEl5lLoJsPp4usvc3drwFkx6HayuEbT7vA==}
-    engines: {node: '>=20'}
+  '@microsoft/teams.common@2.1.0':
+    resolution: {integrity: sha512-7UVRGEYQtNLLYkMwAxaA+0S4ckRxSiJ67U5vfqg3xQnKgY4Wop5ZtVj8zNxCLtoeAROamUToGJSstHsl8SZpUg==}
+    engines: {node: '>=22.12.0'}
 
-  '@noble/hashes@1.8.0':
-    resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
-    engines: {node: ^14.21.3 || >=16}
+  '@noble/hashes@2.4.0':
+    resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
+    engines: {node: '>= 20.19.0'}
+
+  '@opentelemetry/api@1.10.0':
+    resolution: {integrity: sha512-lMkyes8iHrG+mk6WH7X70MdCLI2RS0FwNBY1PyQ8UemaijE2m5mv5A0Niy3HtbYTFrgkUEQjFMXmSAk2hQDuPQ==}
+    engines: {node: '>=8.0.0'}
 
   '@oxfmt/binding-android-arm-eabi@0.67.0':
     resolution: {integrity: sha512-2olh3ioEmc4gRzQm7jxyB1b/PFBoFvTq8KdgYySeNpysDtA6DEg2Mvya4/I6flhL7G0eOrE8RD7JCNCIMhE16Q==}
@@ -1067,7 +1071,7 @@ packages:
   neo-async@2.6.2:
     resolution: {integrity: sha512-Yd3UES5mWCSqR+qNT93S3UoYUkqAZ9lLg8a7g9rimsWmYGK8cVToA4/sF3RrshdyV3sAGMXVUmpMYOw+dLpOuw==}
 
-  node@runtime:26.13.1:
+  node@runtime:26.14.0:
     resolution:
       type: variations
       variants:
@@ -1075,9 +1079,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-ZeVfsT3W2dQ+JhNSbnKssb/8svPxhVmNe3bnjsI3rQM=
+            integrity: sha256-8NQvATQyemyC6UgLqm1JM41enBR+So4UAeQm/P9LbwE=
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-aix-ppc64.tar.gz
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-aix-ppc64.tar.gz
           targets:
             - cpu: ppc64
               os: aix
@@ -1085,9 +1089,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-rsJRTqHOsrpSRV6exlmG9nSaBt11nl2ypy5oiWaMlzU=
+            integrity: sha256-HGWqp9TxqG40SPCcU26kX24j4u9HI5Du4IDpqN65of4=
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-darwin-arm64.tar.gz
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz
           targets:
             - cpu: arm64
               os: darwin
@@ -1095,9 +1099,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-gruWB4okylC5yaOPI3nmvm2HFx/NQA/BTIk0s7zpbi8=
+            integrity: sha256-vrg3AtorF87wOptxTs53bM3EzEJMIdZAPk9dEtmnTOg=
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-darwin-x64.tar.gz
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-darwin-x64.tar.gz
           targets:
             - cpu: x64
               os: darwin
@@ -1105,9 +1109,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-gKMws1QVOCh43xjUGvvRBuqJv7O+AIfWYI4omhTFzH0=
+            integrity: sha256-IGEhZyMnZjuLQdc6OnK9QS9OXTNqrVXL2zq+SvBnh8c=
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-linux-arm64.tar.gz
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-arm64.tar.gz
           targets:
             - cpu: arm64
               os: linux
@@ -1115,9 +1119,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-+Vi7pelENE1N2HMF67q6Vc21vlghGiT09qEqaua9Fu4=
+            integrity: sha256-2KC3GOH+2ZXX1mxcDkaK+b7IPL+gOtZYkkKNcLN2cek=
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-linux-ppc64le.tar.gz
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-ppc64le.tar.gz
           targets:
             - cpu: ppc64le
               os: linux
@@ -1125,9 +1129,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-8rrre+iCFpfnA4RGvY0GrxZMDo3LxAQ5r+hB3Gjm2N4=
+            integrity: sha256-0VRJrq5qgF5TWZG856gz3Od7GacYovBJYm6kSrp5C3A=
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-linux-s390x.tar.gz
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-s390x.tar.gz
           targets:
             - cpu: s390x
               os: linux
@@ -1135,9 +1139,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-uqI7bs2FVYBL96TocC8WNyA5FqENKG0+4W/Oi/Vje4M=
+            integrity: sha256-qiNipwYNONaOQu7JK2BEEXpEexQ1BT0NenMlhFIPx18=
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-linux-x64-musl.tar.gz
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-x64-musl.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -1146,9 +1150,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-UYZ03itiFyil5EhvX7O30pALs8xKqXlp7apGPbmfl3g=
+            integrity: sha256-p/qSBMPyGGneDj5mWK2PvRGa3pneNz1XkcO3Kn80NBw=
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-linux-x64.tar.gz
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-x64.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -1156,10 +1160,10 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-GB6+QxuQeHETqeT8gNOM6G03iIo1OgOG3kTShy5Iy5c=
-            prefix: node-v26.13.1-win-arm64
+            integrity: sha256-CsBksEH+ASyo+V7pfwIfHZU4uwG4kdBpomoYdNGhfCA=
+            prefix: node-v26.14.0-win-arm64
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-win-arm64.zip
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-win-arm64.zip
           targets:
             - cpu: arm64
               os: win32
@@ -1167,10 +1171,10 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-4u3adb+wiWVHBc9loTtYkzv9X1cUjo69qRb1iiR08fc=
-            prefix: node-v26.13.1-win-x64
+            integrity: sha256-OobiXN2/jWaSifkRMMWbprDUoPRyalodhfJupQgGkgw=
+            prefix: node-v26.14.0-win-x64
             type: binary
-            url: https://nodejs.org/download/release/v26.13.1/node-v26.13.1-win-x64.zip
+            url: https://nodejs.org/download/release/v26.14.0/node-v26.14.0-win-x64.zip
           targets:
             - cpu: x64
               os: win32
@@ -1178,25 +1182,14 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-QmhOfxgw756q3QQGcsukG7r/lUnYNGAGmfku4e5bH7E=
+            integrity: sha256-/J3B/lA9AWc4QVRI6FFNFjottjK6EKlhhb/GGPQBUgw=
             type: binary
-            url: https://unofficial-builds.nodejs.org/download/release/v26.13.1/node-v26.13.1-linux-arm64-musl.tar.gz
-          targets:
-            - cpu: arm64
-              os: linux
-              libc: musl
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-BL+e0+MuoTnJr1L23QaHn/b4iAVVoKoRg+8tFWwOAtM=
-            type: binary
-            url: https://unofficial-builds.nodejs.org/download/release/v26.13.1/node-v26.13.1-linux-x64-musl.tar.gz
+            url: https://unofficial-builds.nodejs.org/download/release/v26.14.0/node-v26.14.0-linux-x64-musl.tar.gz
           targets:
             - cpu: x64
               os: linux
               libc: musl
-    version: 26.13.1
+    version: 26.14.0
     hasBin: true
 
   object-inspect@1.13.4:
@@ -1287,8 +1280,8 @@ packages:
   wordwrap@1.0.0:
     resolution: {integrity: sha512-gvVzJFlPycKc5dZN4yPkP8w7Dc37BtP1yczEneOb4uq34pXZcvrtRTmWV8W+Ume+XCxKgbjM+nevkyFPMybd4Q==}
 
-  zod@3.25.75:
-    resolution: {integrity: sha512-OhpzAmVzabPOL6C3A3gpAifqr9MqihV/Msx3gor2b2kviCgcb+HM9SEOpMWwwNp9MRunWnhtAKUoo0AHhjyPPg==}
+  zod@4.6.6:
+    resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
 
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
@@ -1496,11 +1489,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@azure/msal-common@16.13.0': {}
+  '@azure/msal-common@16.14.3': {}
 
-  '@azure/msal-node@5.6.0':
+  '@azure/msal-node@7.1.1':
     dependencies:
-      '@azure/msal-common': 16.13.0
+      '@azure/msal-common': 16.14.3
       jsonwebtoken: 9.0.3
 
   '@babel/runtime@7.29.10': {}
@@ -1587,17 +1580,17 @@ snapshots:
     dependencies:
       hono: 4.13.16
 
-  '@microsoft/agents-activity@1.9.1':
+  '@microsoft/agents-activity@1.10.2':
     dependencies:
-      zod: 3.25.75
+      zod: 4.6.6
 
-  '@microsoft/agents-hosting-extensions-msteams@1.9.1(debug@4.4.3)':
+  '@microsoft/agents-hosting-extensions-msteams@1.10.2(@opentelemetry/api@1.10.0)(debug@4.4.3)':
     dependencies:
-      '@microsoft/agents-activity': 1.9.1
-      '@microsoft/agents-hosting': 1.9.1
+      '@microsoft/agents-activity': 1.10.2
+      '@microsoft/agents-hosting': 1.10.2(@opentelemetry/api@1.10.0)
       '@microsoft/microsoft-graph-client': 3.0.7
-      '@microsoft/teams.api': 2.0.14(debug@4.4.3)
-      zod: 3.25.75
+      '@microsoft/teams.api': 2.1.0(debug@4.4.3)
+      zod: 4.6.6
     transitivePeerDependencies:
       - '@azure/identity'
       - '@azure/msal-browser'
@@ -1608,25 +1601,27 @@ snapshots:
       - stream-browserify
       - supports-color
 
-  '@microsoft/agents-hosting@1.9.1':
+  '@microsoft/agents-hosting@1.10.2(@opentelemetry/api@1.10.0)':
     dependencies:
       '@azure/core-auth': 1.10.1
-      '@azure/msal-node': 5.6.0
-      '@microsoft/agents-activity': 1.9.1
-      '@microsoft/agents-telemetry': 1.9.1
+      '@azure/msal-node': 7.1.1
+      '@microsoft/agents-activity': 1.10.2
+      '@microsoft/agents-telemetry': 1.10.2(@opentelemetry/api@1.10.0)
       jsonwebtoken: 9.0.3
       jwks-rsa: 4.0.1
-      zod: 3.25.75
+      zod: 4.6.6
     transitivePeerDependencies:
       - '@opentelemetry/api'
       - '@opentelemetry/api-logs'
       - supports-color
 
-  '@microsoft/agents-telemetry@1.9.1':
+  '@microsoft/agents-telemetry@1.10.2(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@microsoft/agents-activity': 1.9.1
-      '@noble/hashes': 1.8.0
+      '@microsoft/agents-activity': 1.10.2
+      '@noble/hashes': 2.4.0
       debug: 4.4.3
+    optionalDependencies:
+      '@opentelemetry/api': 1.10.0
     transitivePeerDependencies:
       - supports-color
 
@@ -1635,26 +1630,29 @@ snapshots:
       '@babel/runtime': 7.29.10
       tslib: 2.8.1
 
-  '@microsoft/teams.api@2.0.14(debug@4.4.3)':
+  '@microsoft/teams.api@2.1.0(debug@4.4.3)':
     dependencies:
-      '@microsoft/teams.cards': 2.0.14
-      '@microsoft/teams.common': 2.0.14(debug@4.4.3)
+      '@microsoft/teams.cards': 2.1.0
+      '@microsoft/teams.common': 2.1.0(debug@4.4.3)
+      '@opentelemetry/api': 1.10.0
       jwt-decode: 4.0.0
       qs: 6.17.1
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@microsoft/teams.cards@2.0.14': {}
+  '@microsoft/teams.cards@2.1.0': {}
 
-  '@microsoft/teams.common@2.0.14(debug@4.4.3)':
+  '@microsoft/teams.common@2.1.0(debug@4.4.3)':
     dependencies:
       axios: 1.21.0(debug@4.4.3)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@noble/hashes@1.8.0': {}
+  '@noble/hashes@2.4.0': {}
+
+  '@opentelemetry/api@1.10.0': {}
 
   '@oxfmt/binding-android-arm-eabi@0.67.0':
     optional: true
@@ -2100,7 +2098,7 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  node@runtime:26.13.1: {}
+  node@runtime:26.14.0: {}
 
   object-inspect@1.13.4: {}
 
@@ -2213,6 +2211,6 @@ snapshots:
 
   wordwrap@1.0.0: {}
 
-  zod@3.25.75: {}
+  zod@4.6.6: {}
 
   zod@4.6.7: {}

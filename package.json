@@ -20,9 +20,9 @@
     "@aws-sdk/client-dynamodb": "^3.1159.0",
     "@aws-sdk/lib-dynamodb": "^3.1159.0",
     "@hono/node-server": "^2.1.5",
-    "@microsoft/agents-activity": "^1.9.1",
-    "@microsoft/agents-hosting": "^1.9.1",
-    "@microsoft/agents-hosting-extensions-msteams": "^1.9.1",
+    "@microsoft/agents-activity": "^1.10.2",
+    "@microsoft/agents-hosting": "^1.10.2",
+    "@microsoft/agents-hosting-extensions-msteams": "^1.10.2",
     "handlebars": "^4.7.10",
     "hono": "^4.13.14",
     "zod": "^4.6.7"
