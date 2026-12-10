@@ -35,6 +35,13 @@
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },
+  "engines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.13.1",
+      "onFail": "download"
+    }
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",

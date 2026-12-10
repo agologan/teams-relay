@@ -190,6 +190,9 @@ importers:
       hono:
         specifier: ^4.13.14
         version: 4.13.16
+      node:
+        specifier: runtime:26.13.1
+        version: runtime:26.13.1
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -203,9 +206,6 @@ importers:
       ajv-draft-04:
         specifier: ^1.0.0
         version: 1.0.0(ajv@8.20.0)
-      node:
-        specifier: runtime:26.13.1
-        version: runtime:26.13.1
       oxfmt:
         specifier: ^0.67.0
         version: 0.67.0

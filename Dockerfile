@@ -24,12 +24,24 @@ EXPOSE 3000
 CMD ["pnpm", "dev"]
 
 
-FROM node:26.13.1-alpine
-COPY --from=prod-deps /app/node_modules /app/node_modules
-COPY --from=build /app/dist /app/dist
+FROM alpine:3.25.0 AS runtime
+
+WORKDIR /app
+
+# SQLite defaults to a relative database file under /app; node needs write access.
+RUN apk add --no-cache libstdc++ libatomic \
+  && addgroup -g 1000 node \
+  && adduser -u 1000 -G node -s /bin/sh -D node \
+  && chown node:node /app
+
+ENV NODE_ENV=production
+ENV PATH="/app/node_modules/.bin:$PATH"
+
+COPY --from=prod-deps /app/node_modules ./node_modules
+COPY --from=build /app/dist ./dist
+COPY templates ./templates
 
 EXPOSE 3000
 USER node
-WORKDIR /app
 
 CMD ["node", "dist/server.js"]
