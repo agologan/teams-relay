@@ -24,7 +24,7 @@ EXPOSE 3000
 CMD ["pnpm", "dev"]
 
 
-FROM alpine:3.25.0 AS runtime
+FROM alpine:3.25.1 AS runtime
 
 WORKDIR /app
 
