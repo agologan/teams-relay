@@ -174,7 +174,7 @@ importers:
         version: 3.1159.0(@aws-sdk/client-dynamodb@3.1159.0)
       '@hono/node-server':
         specifier: ^2.1.5
-        version: 2.1.6(hono@4.13.16)
+        version: 2.1.6(hono@4.13.26)
       '@microsoft/agents-activity':
         specifier: ^1.10.2
         version: 1.10.2
@@ -189,7 +189,7 @@ importers:
         version: 4.7.10
       hono:
         specifier: ^4.13.14
-        version: 4.13.16
+        version: 4.13.26
       node:
         specifier: runtime:26.15.1
         version: runtime:26.15.1
@@ -976,8 +976,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@4.13.16:
-    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   http-proxy-agent@7.0.2:
@@ -1590,9 +1590,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/node-server@2.1.6(hono@4.13.16)':
+  '@hono/node-server@2.1.6(hono@4.13.26)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.26
 
   '@microsoft/agents-activity@1.10.2':
     dependencies:
@@ -2006,7 +2006,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.13.16: {}
+  hono@4.13.26: {}
 
   http-proxy-agent@7.0.2:
     dependencies:
